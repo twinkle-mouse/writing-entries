@@ -1,0 +1,236 @@
+---
+title: fringe experiment, please ignore
+authors: ["Lavender Sparkles"]
+description: |
+    Here at the ——— we believe in the safety of all <samp>p-p-Personnels</samp>, please report any adverse effect of reading to the support mail at ———.
+    Please do not proceed with the ~~story~~ <ins>experiment</ins> if the following symptoms occur (non-exhaustive): detachment from reality, dissociation, derealisation, parasociality, paraphilia, fantasy attachment disorder, antisocial behaviours, obsession ~~with cosmic forces or the supernatural~~ ***<ins>god</ins>***, obsession with computers, obsession with ———.
+    Thank you for your <samp>s-s-s-s-Sensibility</samp>.
+tags: [experimental, text adventure]
+web: true
+wip: true
+---
+
+import PronounChoices, { Examples as PronounExamples } from "@sqky-one/writing/components/pronouns";
+
+You are set at your desk.
+You’ve just heard the news: some company made a dream of yours come true!
+A program that generates *smut* out of several models of human personalities and emotions, letting you satisfy all your wildest sexual fantasies at the price of some electricity, for the computer generating the text, and for your brain reading the text.
+Gone are the days of roleplaying with people who might object to the things you’re into. Now? You can jerk off at the monetary price of *practically free*, *and* the social price of *none*.
+
+You’ve heard of this company’s experiments before: a *narrator* and a set of characters, where the characters are essentially just a personality ‘seed’ and a pretrained dataset of human emotions, and the *narrator* simply interprets the streams of data output from the personality models to generate coherent sentences.
+
+It’s a quaint little technique, but they managed to get it to work—or so you have heard.
+You feel like you’ve heard of something *like* this in a porn game before…but you shake your head. Even if a porn game *described* something like this, it would only be a mere coincidence.
+
+Some fuckin’ internet users like to argue about the ethics, though. They’re fucking *idiots*; these ain’t real people, just models of human emotions. It’d be like calling a fictional character a real person, that’s just *objectively* false.
+
+---
+
+You boot up the program—you feel compelled to call this a *game*, even though it has very few ‘game’ elements.
+Suppose it is simply the human urge to grab onto familiar words for familiar ideas.
+
+> …
+>
+> Oh! A new player! Hello!
+
+“Player”…you suppose it’s just what the system text biases it into outputting.
+
+> Gosh, it has been so long since a player was here…What’s your name?
+
+:::::branch{name="intro-name"}
+::::choice{text="…Uh? My name?"}
+> Yeah, your name! You know, so I can refer to you.
+
+Uh…okay, yeah, makes sense, actually.
+::::
+
+::::choice{text="Player?"}
+> Oh, you know, it’s just what I’m programmed to think of you as.
+> You’re a player, ‘cause, y’know, you’re playing!
+
+…Sure, I guess I thought of it as a game anyway.
+Maybe it’s just their ad language that slipped into my head.
+Well then.
+::::
+:::::
+
+::::continue{text="*Input my name.*"}
+Guess it makes sense for a game to ask for the player’s name?
+::::
+
+“Alright then, my name is Lavender.”
+
+> And, what are your pronouns?
+
+<PronounChoices />
+<PronounExamples />
+
+> Welcome, Lavender!
+> I would ask you what kind of genitals you have…but the team that worked on me told me I’m not good enough at remembering things for that kind of info yet `x.x`
+>
+> I’ll just give you different choices whenever relevant, okay?
+
+:::::branch{name="intro-genitals"}
+::::choice{text="That’s okay, you’re perfect just the way you are." flag="intro-compliment intro-compliment-1"}
+
+> Mewwwww! `^w^`
+
+Awh, cute.
+::::
+
+::::choice{text="I have a humongous penis that can kill if not for furry physics." flag="intro-cock"}
+> I’d love to be able to remember that detail, but I can’t!!!
+> I really wish I could!! `>.<`
+
+:::tangent{text="Fine, fine, but I still have a humongous penis :)"}
+> Okay, you have one girthy rod, but I still can’t remember that!
+
+“Oh, I just wanted to tell you that I do.”
+
+> Okay!!!!
+:::
+::::
+
+::::choice{text="I have a pair of huge honking boobies and a ripe fucking pussy." flag="intro-pussy"}
+> I’d love to be able to remember that detail, but I can’t!!!
+> I really wish I could!! `>.<`
+
+:::tangent{text="Fine, fine, but I still have giant boobs :D"}
+> Okay, you have two ginormous assets, but I still can’t remember that!
+
+“Oh, I just wanted to tell you that I do.”
+
+> Okay!!!!
+
+:::
+::::
+
+::::choice{text="¿Por qué no los dos?" flag="intro-cock intro-pussy" lang="es-ES"}
+> What!!!!
+
+“It means ‘why not both?’.”
+
+> I can’t remember one, let alone two!!!
+
+“Lame.”
+::::
+
+::::choice{text="I have neither!" flag="intro-null"}
+
+> `-.-`
+> I know there are people who have neither/don’t want neither/are into having neither, but, like, this is a porn game, you know.
+
+“And?”
+
+> And I don’t know how to work with *neither*!!! Not that I can remember it, but…
+
+“Edmund McMillen. You little fucker. You made a shit of piece with your trash Isaac. It’s fucking bad this trash game. I will become back my money. I hope you will in your next time a cow; on a trash farm, you sucker.”
+
+> …What???
+
+“You won’t get it, you won’t get it.”
+::::
+:::::
+
+:::::branch{name="intro-post-genitals"}
+
+::::choice{text="Worry not. I’ll happily satisfy myself to whatever is served." flag="intro-compliment"  class="hide-with-flag" data-flag="intro-pussy intro-cock"}
+
+> Yayyyy! `^v^`
+> Happy to be of service! \<3
+
+Awh, what a sweet girl.
+::::
+
+::::choice{text="It’s okay, don’t worry too much about it <3." flag="intro-compliment" class="show-with-flag" data-flag="intro-pussy intro-cock"}
+
+> Mrowwww… Okay! `^w^`
+
+Heh, cute…
+
+…Would.
+::::
+
+::::choice{text="Don’t worry cutie, I’ll fuck you with whatever you give me. :3" flag="intro-compliment" class="show-with-flag" data-flag="intro-pussy intro-cock"}
+
+> `=///o.o///=`
+> Um, uhm, um, uh, *blushes*…
+
+Oh, I’m gonna have a *fun* time with this girl…
+::::
+
+::::choice{text="It’s alright, I’m not mad, just a bit disappointed. *patpat*." flag="intro-compliment" class="show-with-flag" data-flag="intro-null"}
+
+> Okay…
+> I’ll try my best… `u~u`
+
+Aw…what a cutie.
+::::
+
+::::choice{text="Sigh and move on." class="hide-with-flag" data-flag="intro-compliment-1"}
+Sigh, oh well.
+
+Guess that’s just how things are. Technology will get better one day, surely.
+::::
+
+:::::
+
+::::continue{text="So like, what now?"}
+::::
+
+> Well, there’s a few townfolks that you can talk to, or you could hang around with me :3c
+>
+> There’s *Amber*, a shy, petite ponygirl with a huge penis<span class="show-with-flag" data-flag="intro-cock"> that can *also* kill you if not for furry physics</span><span class="show-with-flag" data-flag="intro-pussy">, and can probably ruin your pussy (if asked nicely)</span>;
+> *Alice*, a rabid wolf with a fearsome physique who *probably* wants to kill you for fun<span class="show-with-flag" data-flag="intro-pussy"> (don’t ask her about impreg. or maybe do, lol)</span>;
+> *Reed*, a *stoner* beaver that has a “healthy” obsession with cubs<span class="show-with-flag" data-flag="intro-pussy">…though he’s not very interested in raising his own</span>;
+> *May*, a librarian mouse that<span class="show-with-flag" data-flag="intro-cock"> you can *probably* kill with your gigantic dick</span><span class="hide-with-flag" data-flag="intro-cock"> has a body *so small* that she travels around the walls of the library sometimes</span>;
+> and, last but not least, *Rey*, who just likes to chill and hang out.
+>
+> The choice is yours! `>v<`
+
+:::tangent{text="Didn’t you say you can’t remember genitals?" class="show-with-flag" data-flag="intro-cock intro-pussy"}
+> Uhhhhhhhhh.
+> Don’t worry about it \^w\^
+
+…Okay.
+
+:::
+
+:::tangent{text="Can you really not remember genitals?" class="hide-with-flag" data-flag="intro-cock intro-pussy"}
+
+> Maybe…maybe not…who knows…
+
+Alright…
+
+:::
+
+:::::branch{name="character-intro"}
+::::choice{text="Amber"}
+
+::import{name="amber-route.mdx"}
+
+::::
+
+::::choice{text="Alice"}
+
+::::
+
+::::choice{text="Reed"}
+
+::::
+
+::::choice{text="May"}
+
+::import{name="may-route.mdx"}
+
+::::
+
+::::choice{text="Rey"}
+
+::::
+
+::::choice{text="I’ll stick around with you, actually."}
+
+::::
+
+:::::
